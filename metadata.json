@@ -1,0 +1,5 @@
+{
+  "name": "單一產品提案設計",
+  "description": "一款高端產品提案生成器，模擬掃描網頁內容並使用 Gemini AI 生成專業的 PDF 報告。",
+  "requestFramePermissions": []
+}
